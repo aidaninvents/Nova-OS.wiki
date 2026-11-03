@@ -1,0 +1,1 @@
+Nova OS was started by ChatGPT and Aidan Gaber on Saturday, September 26 at 9:25 AM.
